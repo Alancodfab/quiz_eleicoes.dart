@@ -1,7 +1,7 @@
 # Quiz Eleições no Brasil
 
 **Trilha:** Desenvolvimento Mobile
-**Integrantes:** Alan da cruz dos Santos
+**Integrantes:** Alan da cruz dos Santos E Sara Machado Silva
 ## Apresentação
 Quiz no terminal, feito em Dart, sobre o sistema eleitoral brasileiro: quantos
 vereadores, deputados e senadores são eleitos, quanto dura cada mandato e qual
